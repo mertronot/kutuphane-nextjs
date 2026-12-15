@@ -2,7 +2,7 @@
 
 **BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
-Laravel örneğindeki kitap, üye ve ödünç ilişkilerini bu kez Next.js, Prisma ve SQLite ile inceleyin.
+Kütüphane Yönetimi, kitap kataloğu ve ödünç kayıtlarının takibi için Next.js ve Prisma tabanlı bir web uygulamasıdır. Sistem, ödünç verme işlemi öncesinde kitabın stok durumunu, üyeliğin geçerliliğini ve üyenin ödünç alma sınırını denetler. Yönetim paneli, aktif ödünç kayıtlarını ve geciken iadeleri gösterir.
 
 ## İlk kurulum
 
@@ -20,7 +20,7 @@ npm run dev
 
 [Uygulamayı localhost üzerinde açın](http://localhost:3000). Sunucuyu durdurmak için **Ctrl+C** kullanın. Sonraki açılışlarda proje klasöründe yalnızca `npm run dev` çalıştırın.
 
-## İlk deneme
+## Kullanım
 
 Kitaplar sayfasından bir kitap seçin. Ödünç Ver ekranında bir üye seçerek stok değişimini izleyin. Yerel veritabanı `prisma/dev.db` dosyasıdır. Özgün PostgreSQL geçişleri `prisma/postgresql-migrations` altında saklanır.
 
@@ -38,4 +38,4 @@ Kitaplar sayfasından bir kitap seçin. Ödünç Ver ekranında bir üye seçere
 
 ---
 
-Bu örnek, derste öğretmen bilgisayarında yapay zekâ desteğiyle geliştirildi. Ders yönergesi özgün ödev koşullarını içerir. Bu sürüm tek bilgisayarda yerel kullanım içindir. Bulut kurulumu gerekmez. Gerçek kişisel verileri ve gizli anahtarları depoya eklemeyin.
+Bu sürüm, bulut hizmeti yapılandırması gerektirmeden yerel ortamda çalışır. Kişisel veriler ve gizli anahtarlar sürüm kontrolü dışında tutulmalıdır.
