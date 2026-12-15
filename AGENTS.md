@@ -1,4 +1,4 @@
-# Ajan Kuralları (BTÖ-303 Ara Uygulama 2)
+# Ajan Kuralları (BTÖ-303)
 
 - Bu proje, konsepte dayalı bir Next.js (App Router, TypeScript) CRUD uygulamasıdır; konsept README.md başında yazılıdır.
 - Veritabanı Neon Postgres, ORM Prisma'dır. Bağlantı adresi yalnızca DATABASE_URL ortam değişkeninden okunur; koda yazılmaz.

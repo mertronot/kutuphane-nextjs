@@ -1,4 +1,4 @@
-// Prisma Schema for Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303 Ara Uygulama 2)
+// Prisma Schema for Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303)
 
 generator client {
   provider = "prisma-client-js"

@@ -1,6 +1,6 @@
 # Kütüphane yönetimi · Next.js
 
-**BTÖ-303 · Ara uygulama 2** · [Ders yönergesi](26-27-bto-303-ara-uygulama-2.md) · [Ders notları](docs/ders-notlari.md)
+**BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
 Laravel örneğindeki kitap, üye ve ödünç ilişkilerini bu kez Next.js, Prisma ve SQLite ile inceleyin.
 
@@ -9,8 +9,8 @@ Laravel örneğindeki kitap, üye ve ödünç ilişkilerini bu kez Next.js, Pris
 Git, Node.js 24 LTS ve npm gerekir. Aşağıdaki komutları yeni bir klasör oluşturabileceğiniz bir terminalde çalıştırın.
 
 ```bash
-git clone https://github.com/mertronot/bto303-ara-2.git
-cd bto303-ara-2
+git clone https://github.com/mertronot/kutuphane-nextjs.git
+cd kutuphane-nextjs
 npm ci
 node setup.mjs
 npx prisma migrate deploy

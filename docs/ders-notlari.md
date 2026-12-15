@@ -1,6 +1,6 @@
 > Dersteki özgün geliştirme notlarıdır. Güncel yerel kurulum için [README](../README.md) dosyasını izleyin.
 
-# Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303 Ara Uygulama 2)
+# Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303)
 
 Bu proje, BTÖ-303 dersi kapsamında geliştirilmiş; modern, güvenilir ve konsept tabanlı bir **Kütüphane Ödünç ve Envanter Yönetim Sistemi** Next.js (App Router, TypeScript, Prisma, Neon Postgres, Tailwind CSS) web uygulamasıdır.
 
@@ -117,7 +117,7 @@ erDiagram
 1. **Depoyu klonlayın:**
    ```bash
    git clone <depo-adresi>
-   cd bto303-ara2-<ogrenci-no>
+   cd kutuphane-nextjs-<ogrenci-no>
    ```
 
 2. **Bağımlılıkları yükleyin:**
