@@ -1,0 +1,72 @@
+// Prisma Schema for Kütüphane Ödünç ve Envanter Yönetim Sistemi (BTÖ-303 Ara Uygulama 2)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Kategori {
+  id        String   @id @default(cuid())
+  ad        String   @unique
+  aciklama  String?
+  kitaplar  Kitap[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([ad])
+}
+
+model Kitap {
+  id          String   @id @default(cuid())
+  baslik      String
+  yazar       String
+  isbn        String   @unique
+  sayfaSayisi Int
+  stokSayisi  Int      @default(1)
+  kategoriId  String
+  kategori    Kategori @relation(fields: [kategoriId], references: [id], onDelete: Restrict)
+  oduncler    Odunc[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([baslik])
+  @@index([kategoriId])
+}
+
+model Uye {
+  id        String   @id @default(cuid())
+  adSoyad   String
+  eposta    String   @unique
+  telefon   String
+  uyeNo     String   @unique
+  aktifMi   Boolean  @default(true)
+  oduncler  Odunc[]
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([uyeNo])
+  @@index([eposta])
+}
+
+model Odunc {
+  id              String    @id @default(cuid())
+  kitapId         String
+  uyeId           String
+  oduncTarihi     DateTime  @default(now())
+  sonTeslimTarihi DateTime
+  iadeTarihi      DateTime?
+  durum           String    @default("AKTIF")
+  notlar          String?
+  kitap           Kitap     @relation(fields: [kitapId], references: [id], onDelete: Restrict)
+  uye             Uye       @relation(fields: [uyeId], references: [id], onDelete: Restrict)
+  createdAt       DateTime  @default(now())
+  updatedAt       DateTime  @updatedAt
+
+  @@index([kitapId])
+  @@index([uyeId])
+  @@index([durum])
+}
